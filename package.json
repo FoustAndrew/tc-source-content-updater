@@ -48,7 +48,7 @@
   },
   "homepage": "https://github.com/unfoldingWord/tc-source-content-updater#readme",
   "engines": {
-    "node": ">=16.14 <18.21"
+    "node": ">=18.0.0"
   },
   "devDependencies": {
     "babel-cli": "^6.26.0",
